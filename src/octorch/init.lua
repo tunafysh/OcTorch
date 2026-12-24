@@ -1,10 +1,6 @@
-model = {}
+local octorch = {}
 
-function model:compile()
-    
-end
-function model:train (epochs)
-    
-end
+octorch.Tensor = require("octorch.tensor")
+octorch.Dataset = require("octorch.dataset")
 
-return model
+return octorch
